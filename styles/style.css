@@ -40,7 +40,7 @@ ol {
   list-style: none;
 }
 
-/* РљР°СЃС‚РѕРјРЅС‹Р№ СЃРєСЂРѕР»Р»Р±Р°СЂ */
+/* Кастомный скроллбар */
 .custom-scrollbar::-webkit-scrollbar {
   width: 4px;
 }
@@ -63,7 +63,7 @@ ol {
   white-space: nowrap;
 }
 
-/* Р›РµР№Р°СѓС‚ */
+/* Лейаут */
 .content {
   display: flex;
   align-items: flex-end;
@@ -121,7 +121,7 @@ ol {
   padding: 0 3px;
 }
 
-/* Р—Р°РіРѕР»РѕРІРѕРє */
+/* Заголовок */
 .title {
   font-family: Oswald, sans-serif;
   font-size: 80px;
@@ -134,7 +134,7 @@ ol {
   color: rgb(255 255 255 / 0.2);
 }
 
-/* РљР°СЂС‚РѕС‡РєРё */
+/* Карточки */
 .content__card-link {
   display: block;
   color: inherit;
@@ -201,7 +201,7 @@ ol {
   object-position: center;
 }
 
-/* Р¤РѕСЂРјР° */
+/* Форма */
 .search-form {
   display: flex;
   justify-content: space-between;
@@ -284,7 +284,7 @@ ol {
   opacity: 1;
 }
 
-/* РљРЅРѕРїРєРё */
+/* Кнопки */
 .button {
   border: 1px solid #fff;
   color: #fff;
